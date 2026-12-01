@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "2.1.59",
-  "publishedAt": "2026-11-21",
-  "notes": "新增「棕榈晚霞」主题，带来晚霞壁纸、淡棕榈叶纹，以及同步时会扇动翅膀的白色海鸥。卡片、弹窗、统计图、桌面小组件和图片导出都适配了新主题，也修复了小屏大字号下的文字裁切、异常换行和长确认框无法滚动的问题。\n\n我现在在外旅行，这次主题是远程操作电脑完成的。大部分视觉效果只在模拟器上验证过，真机验证还比较有限。如果大家使用新主题时发现 Bug 或显示不对的地方，欢迎发邮件告诉我。\n\n反馈邮箱 clay106@icloud.com",
-  "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.1.59-release.apk"
+  "versionCode": 107,
+  "versionName": "2.1.61",
+  "publishedAt": "2026-12-01",
+  "notes": "完全重构了APP架构，文案对标iOS版进行了全量提升和精简，新增圣诞限定壁纸、自定义冰果挑战等内容。",
+  "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.1.61-release.apk"
 }
