@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
+  "versionCode": 111,
   "versionName": "2.2.0",
   "publishedAt": "2026-12-02",
-  "notes": "又修复了一些BUG。",
+  "notes": "• 待发售卡片补充会员价、优惠原价和已公布的发售年份或季节。过期优惠会从优惠筛选中移除。\n• 优化日服待发售游戏的跳转。有商品链接时直达商品页，仅有总览链接时按游戏名打开任天堂官网搜索。\n• 待发售和折扣数据较旧时，可以点「重试」。",
   "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.2.0-release.apk"
 }
