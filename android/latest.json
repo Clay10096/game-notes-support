@@ -3,5 +3,5 @@
   "versionName": "2.2.0",
   "publishedAt": "2026-12-03",
   "notes": "• 优化任天堂同步，优先使用港版封面和中文标题。已导入的游戏会在同步时补正资料，保留手动编辑的标题、封面和裁切。\n• 修复《动物森友会》等同一本体在 Switch 和 Switch 2 上重复显示的问题。首页合为一张卡，详情保留两代主机的游玩记录，累计时长只计一次。\n• 修复部分港版官方封面无法缓存的问题。",
-  "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.2.0-build112-release.apk"
+  "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.2.0-release.apk"
 }
