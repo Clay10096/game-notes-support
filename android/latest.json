@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
+  "versionCode": 114,
   "versionName": "2.2.0",
-  "publishedAt": "2026-12-05",
-  "notes": "• PlayStation 和 Steam 支持连接多个账号，可按账号筛选游戏、查看时长和管理已导入的记录。\n• 修复覆盖导入备份时可能误删其他账号游戏和笔记的问题。备份缺少时长或奖杯信息时，保留本机已有的数据。\n• 修复合并游戏按账号查看、编辑和清理时，时长与购买记录可能归错账号的问题。隐藏涉及多个账号的合并卡片前会提示确认。\n• 修复 PlayStation 奖杯未读完却显示同步成功的问题。Xbox 重新授权时会核对原账号。",
+  "publishedAt": "2026-12-06",
+  "notes": "• 新增「十字键」和「Gamebook」两款桌面图标，可在「设置 → 外观与显示 → App 图标」切换，也可以恢复默认图标。\n• 修复同一款任天堂游戏在 Switch 和 Switch 2 上重复显示、重复累计游玩时长的问题，保留两台主机的游玩记录。\n• 修复逐日统计漏计和旧备份导入后时长变小的问题，让合并预览与保存后的时长一致。",
   "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.2.0-release.apk"
 }
