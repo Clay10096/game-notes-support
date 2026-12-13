@@ -1,7 +1,7 @@
 {
-  "versionCode": 118,
+  "versionCode": 119,
   "versionName": "2.2.0",
-  "publishedAt": "2026-12-12",
-  "notes": "• 进一步优化首页、详情、设置、各类弹窗、待发售、折扣和 NS 精选卡片等界面以更适配安卓手机。\n• 新增购买年份多选、同平台多账号合并显示和触感反馈开关。\n• 首页和桌面小组件的「本周玩得最多」增加 PlayStation、Steam 和 Xbox。",
+  "publishedAt": "2026-12-13",
+  "notes": "·重新设计的基础主题全新上线，让「白色磨砂」以「明亮色块」重焕新颜。\n·修正已知的问题及提升操作稳定性。",
   "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.2.0-release.apk"
 }
