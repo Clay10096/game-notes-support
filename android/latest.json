@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "2.2.0",
-  "publishedAt": "2026-12-13",
-  "notes": "修复一些已知的问题。",
-  "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.2.0-release.apk"
+  "versionCode": 121,
+  "versionName": "2.2.1",
+  "publishedAt": "2026-12-15",
+  "notes": "• 购买金额新增「获赠」和「金币」，支持按版本独立记录、批量编辑、分享导出和备份。获赠和金币不计入花费，也不参与汇率换算。\n• 先填写购买金额或日期再选择版本时，已有信息归到第一个选中的版本，后续版本的金额留空。\n• 修复部分 PlayStation 跨平台游戏共用奖杯时漏收的问题。更新后同步可补齐遗漏游戏，并保留已有记录和手动编辑。",
+  "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.2.1-release.apk"
 }
