@@ -1,7 +1,7 @@
 {
-  "versionCode": 126,
-  "versionName": "2.2.6",
-  "publishedAt": "2026-12-26",
-  "notes": "• 底栏新增「综合」，集中管理统计、主题、导出分享等功能，筛选和排序移至首页搜索按钮旁。\n• 支持自定义底栏第二个快捷入口，点击「综合」右上角的图钉即可设置。\n• 合并后的游戏支持「分别编辑」，可按平台、账号或版本独立修改，无需解除合并。\n• 优化购买金额与版本的录入和展示，支持单独移除指定版本及其购买信息。\n• 优化小屏及大字号下的界面排版，修复部分机型底栏留白、键盘遮挡等问题。\n• 提升待发售、游戏折扣和 NS 精选的数据加载稳定性。",
-  "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.2.6-release.apk"
+  "versionCode": 127,
+  "versionName": "2.2.7",
+  "publishedAt": "2026-12-30",
+  "notes": "修复了若干已知的BUG。",
+  "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.2.7-release.apk"
 }
