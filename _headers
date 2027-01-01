@@ -4,3 +4,7 @@
 /android/*.apk
   Content-Type: application/vnd.android.package-archive
   Content-Disposition: attachment
+
+/GameNotes-Android-v2.2.9-pages.bin
+  Content-Type: application/vnd.android.package-archive
+  Content-Disposition: attachment; filename="GameNotes-Android-v2.2.9-release.apk"
