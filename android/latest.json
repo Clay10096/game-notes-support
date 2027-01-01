@@ -3,5 +3,5 @@
   "versionName": "2.2.9",
   "publishedAt": "2027-01-02",
   "notes": "• 新增「替换为中文名」。从首页底栏「综合」进入，可按原名、中文名搜索或按平台筛选，再对照原名和中文名勾选替换。离线名称库覆盖任天堂、PlayStation、Steam 和 Xbox，收录约 1.4 万个游戏中文名、2.6 万余条平台匹配记录。\n• 可开启「自动替换新导入的游戏名」，让本机今后通过账号同步的新游戏自动使用匹配到的中文名。手动修改的名称会保留，替换和恢复也会保留游玩时长、评分和简评。\n• 已替换的游戏可在「可恢复」中找回原名。恢复后，下次匹配时默认不勾选这款游戏。\n• 新功能适配明亮色块、暗夜霓虹、棕榈晚霞和圣诞金铃四个主题，并针对小屏、大字号和自选壁纸调整了排版与文字对比度。",
-  "downloadUrl": "https://clay10096.github.io/game-notes-support/android/GameNotes-Android-v2.2.9-release.apk"
+  "downloadUrl": "https://game-notes-support.pages.dev/android/GameNotes-Android-v2.2.9-release.apk"
 }
